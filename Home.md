@@ -1,0 +1,1 @@
+Bienvenidos a todos queremos poder crear una plataforma de Robótica educativa donde los niños y niñas, jóvenes de lugares vulnerables como casas hogar, tutelares de menores, escuelas rurales, escuelas indígenas puedan aprender de la robótica espacial!
